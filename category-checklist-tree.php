@@ -1,7 +1,10 @@
 <?php
 /*
-Plugin Name: Category Checklist Tree
-Version: 1.3.2
+Plugin Name: Category Checklist Tree — Afterware
+Requires PHP: 8.3.28
+Requires at least: 6.8.3
+Update URI: https://updates.afterware.io/category-checklist-tree
+Version: 1.3.2.1
 Description: Preserves the category hierarchy on the post editing screen
 Author: scribu
 Author URI: http://scribu.net
